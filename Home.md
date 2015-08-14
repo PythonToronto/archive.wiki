@@ -3,6 +3,7 @@
 ## August 12, 2015
 
 Sponsor: [G Adventures](https://www.gadventures.com/)
+
 Location: [G Adventures](https://www.gadventures.com/)
 
 Presenters:
