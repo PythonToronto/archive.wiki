@@ -11,5 +11,6 @@ Presenters:
 * 
 * Hany Fahim: "Earthquakes and the Moon: Tales from the Ops Side"
   * On leap seconds and how they messed up a lot of servers in 2012
-* Christopher Trudeau: "Introduction to Kivy"
+* Christopher Trudeau: [Introduction to Kivy](https://github.com/PythonToronto/archive/blob/master/2015/08/kivychat.pdf)
   * An introduction to the Kivy GUI Framework
+  * [Source Code](https://github.com/Aziiri-dev/kivychat)
