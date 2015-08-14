@@ -16,3 +16,6 @@ Presenters:
 * Christopher Trudeau: [Introduction to Kivy](https://github.com/PythonToronto/archive/blob/master/2015/08/kivychat.pdf)
   * An introduction to the Kivy GUI Framework
   * [Source Code](https://github.com/Aziiri-dev/kivychat)
+
+# Older Talks
+* Giles Orr: 2014-11-19 [Vim, the Power of Antiquity](http://www.gilesorr.com/code/vim/slides/)
