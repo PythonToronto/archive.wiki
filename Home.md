@@ -1,5 +1,34 @@
 # Python Toronto Presentation Archive
 
+## November 17, 2015
+
+Sponsor: [Statflo](http://statflo.com)
+
+Location: [Statflo](http://statflo.com)
+
+Presenters:
+
+* Michael Steck-Efantis on a scientific calculator he wrote in Python and PyGame
+* Alex Volkov spoke about:
+    * [fuzzywuzzy string matching library](https://pypi.python.org/pypi/fuzzywuzzy/0.6.0)
+    * Python Context Managers [py2](https://docs.python.org/2/library/contextlib.html) [py3](https://docs.python.org/3/library/contextlib.html)
+
+
+## October 14, 2015
+
+Sponsor: [PurePages](http://purpages.ca)
+
+Location: [PurePages](http://purpages.ca)
+
+Presenters:
+
+* Giles Orr spoke about the Toronto Public Library [Open Data Hackathon](tpl.ca/hackathon)
+* David Wolever spoke about some tools he's written:
+    * [Nose Parameterized](https://github.com/wolever/nose-parameterized)
+    * [Open Atomic from UNSTDLIB](https://github.com/shazow/unstdlib.py)
+    * [pprintpp](https://github.com/wolever/pprintpp)
+* Suart Williams presented some [Python Epiphanies](https://github.com/oreillymedia/python_epiphanies)
+
 ## August 12, 2015
 
 Sponsor: [G Adventures](https://www.gadventures.com/)
@@ -8,7 +37,6 @@ Location: [G Adventures](https://www.gadventures.com/)
 
 Presenters:
 
-* 
 * Hany Fahim: [Earthquakes and the Moon: Tales from the Ops Side](https://github.com/PythonToronto/archive/blob/master/2015/08/Tales_from_the_Ops_Side_-_Earthquakes_and_the_Moon.pdf)
   * On leap seconds and how they messed up a lot of servers in 2012
 * Christopher Trudeau: [Introduction to Kivy](https://github.com/PythonToronto/archive/blob/master/2015/08/kivychat.pdf)
