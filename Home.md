@@ -9,9 +9,11 @@ Location: [Statflo](http://statflo.com)
 Presenters:
 
 * Michael Steck-Efantis on a scientific calculator he wrote in Python and PyGame
+    * [Demo Video](https://www.youtube.com/watch?v=7AsBrweEQqc)
 * Alex Volkov spoke about:
     * [fuzzywuzzy string matching library](https://pypi.python.org/pypi/fuzzywuzzy/0.6.0)
-    * Python Context Managers [py2](https://docs.python.org/2/library/contextlib.html) [py3](https://docs.python.org/3/library/contextlib.html)
+    * Python Context Managers ([py2](https://docs.python.org/2/library/contextlib.html))([py3](https://docs.python.org/3/library/contextlib.html))
+    * [Jupyter notebooks from talk](https://github.com/PythonToronto/archive/tree/master/2015/11/fuzzy_context)
 
 
 ## October 14, 2015
