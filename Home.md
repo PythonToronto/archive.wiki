@@ -1,5 +1,17 @@
 # Python Toronto Presentation Archive
 
+## January 27, 2016
+
+Sponsor/Location: [VM Farms](https://vmfarms.com)
+
+Presenters:
+
+* David Wolever on [autorepr](https://github.com/wolever/autorepr) a tool for
+automating your "repr" methods in a class
+* Michael Moorhouse on his [breadmaker](https://github.com/PythonToronto/archive/tree/master/2016/01/MJM_Bread.ppt)
+* Jason Peddle on [Serializing a Django tree](http://typh.com/proxy-talk)
+(https://github.com/jwpeddle/proxy-talk)
+
 ## November 17, 2015
 
 Sponsor: [Statflo](http://statflo.com)
