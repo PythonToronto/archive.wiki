@@ -11,7 +11,7 @@ automating your "repr" methods in a class
 * Michael Moorhouse on his [breadmaker](https://github.com/PythonToronto/archive/tree/master/2016/01/MJM_Bread.ppt)
 * Jason Peddle on [Serializing a Django tree](http://typh.com/proxy-talk)
 (https://github.com/jwpeddle/proxy-talk)
-* Peter Chng on viewing data from the [2013 Chicago Marathon](https://github.com/PythonToronto/archive/tree/master/2016/01/2013ChicagoMarathon.pdf)
+* Peter Chng on viewing data from the [2013 Chicago Marathon](https://github.com/PythonToronto/archive/tree/master/2016/01/2013ChicagoMarathonPresentation.pdf)
 
 ## November 17, 2015
 
