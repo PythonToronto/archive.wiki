@@ -1,5 +1,17 @@
 # Python Toronto Presentation Archive
 
+## April 20, 2016
+
+Sponsor/Location: [Mackenzie Investments](https://www.mackenzieinvestments.com)
+
+Presenters:
+
+* Peter Chng on [2011-2015 Boston Marathon Results Analysis](https://github.com/PythonToronto/archive/blob/master/2016/04/2011-2015%20Boston%20Marathon%20Presentation.pdf)
+* Michael Moorhouse on [PyShot](https://github.com/mjmoorhouse/PyShot), some 
+python that does video and audio processing to help practice target shooting
+* Martin Durant on [Taking the Java out of Pythonic Big Data](https://github.com/PythonToronto/archive/blob/master/2016/04/distcp.ipynb)
+
+
 ## January 27, 2016
 
 Sponsor/Location: [VM Farms](https://vmfarms.com)
