@@ -6,6 +6,7 @@ Sponsor/Location: [Mackenzie Investments](https://www.mackenzieinvestments.com)
 
 Presenters:
 
+* Stuart Williams on [Boolean Indexing in Pandas](https://github.com/PythonToronto/archive/blob/master/2016/04/Pandas-Boolean-Indexing.html)
 * Peter Chng on [2011-2015 Boston Marathon Results Analysis](https://github.com/PythonToronto/archive/blob/master/2016/04/2011-2015%20Boston%20Marathon%20Presentation.pdf)
 * Michael Moorhouse on [PyShot](https://github.com/mjmoorhouse/PyShot), some 
 python that does video and audio processing to help practice target shooting
