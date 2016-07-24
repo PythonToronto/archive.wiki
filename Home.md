@@ -1,5 +1,16 @@
 # Python Toronto Presentation Archive
 
+## July 20, 2016
+
+Sponsor/Location: [Canopy Labs](https://www.canopylabs.com)
+
+Presenters:
+
+* Canopy Labs presented on how they use Python
+* Antonia Stevens on [Why you should never run as root](https://github.com/PythonToronto/archive/blob/master/2016/07/RootWhyNotAndHow.pdf)
+* Jess Smith on [Code Mentor](https://codementor-slides.herokuapp.com) [src]( https://github.com/jessamynsmith/codementor-slidedeck/)
+* Andres De Castro on [Scraping the Tokyo Exchange](https://github.com/andres-de-castro/scraping)
+
 ## April 20, 2016
 
 Sponsor/Location: [Mackenzie Investments](https://www.mackenzieinvestments.com)
