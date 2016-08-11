@@ -11,6 +11,16 @@ Presenters:
 * Jess Smith on [Code Mentor](https://codementor-slides.herokuapp.com) [src]( https://github.com/jessamynsmith/codementor-slidedeck/)
 * Andres De Castro on [Scraping the Tokyo Exchange](https://github.com/andres-de-castro/scraping)
 
+## June 15, 2016
+
+Sponsor/Location: [EventMobi](http://www.eventmobi.com/)
+
+Presenters:
+
+* Graham Toppin on [Approximating: Making Reasonable Guesses](http://slides.com/gylthuin/approximating/fullscreen?token=VzsnJRHH)
+* Dorian Pula on "Docker Containers and Python"
+* Elaine Wong on "PyCon USA 2016"
+
 ## April 20, 2016
 
 Sponsor/Location: [Mackenzie Investments](https://www.mackenzieinvestments.com)
