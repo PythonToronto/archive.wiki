@@ -1,5 +1,14 @@
 # Python Toronto Presentation Archive
 
+## August 16, 2016
+
+Sponsor/Location: [VM Farms](https://vmfarms.com)
+
+Presenters:
+
+* Hany Fahim on [Tales from the Ops side -- How Brazil kept us up at night](https://github.com/PythonToronto/archive/blob/master/2016/08/Tales_from_the_Ops_side-How_Brazil_kept_us_up_at_night.pdf)
+* Andrey Petrov on [Why aren't we using SSH for everything?](https://github.com/PythonToronto/archive/blob/master/2016/08/PythonToronto2016-SSH_how_does_it_even.pdf)
+
 ## July 20, 2016
 
 Sponsor/Location: [Canopy Labs](https://www.canopylabs.com)
