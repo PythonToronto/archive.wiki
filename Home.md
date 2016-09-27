@@ -6,6 +6,7 @@ Sponsor/Location: [Wave](https://waveapps.com)
 
 Presenters:
 
+* Nick Presta spoke about "Developer Experience at Wave"
 * David Wolever on a collection of libraries: 
 (https://github.com/wolever/autorepr), 
 (https://github.com/wolever/nose-parameterized), 
@@ -13,7 +14,6 @@ Presenters:
 (https://github.com/wolever/pg-histogram/blob/master/histogram.sql)
 * David Langer on [locust.io: load testing that won't make you angry] (https://github.com/PythonToronto/archive/blob/master/2016/09/langer.pdf)
 * Michael Dibernardo on [500 Lines or Less] (https://github.com/PythonToronto/archive/blob/master/2016/09/dibernardo.pdf)
-* Nick Presta
 
 
 ## August 16, 2016
