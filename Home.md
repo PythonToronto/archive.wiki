@@ -8,7 +8,7 @@ Presenters:
 
 * Hany Fahim on [Tales from the Ops Side - Unpacking an Anomaly] (https://github.com/PythonToronto/archive/blob/master/2017/01/Tales from the Ops Side - Unpacking an Anomaly.pdf)
 * Myles Braithwaite on [Creating Chat Bots] (https://github.com/PythonToronto/archive/blob/master/2017/01/chat-bots.md)
-* David Wolever on [Postgres MVCC and You] (https://github.com/PythonToronto/archive/blob/master/2017/01/postgres-mvss-and-you-python-toronto-talk.txt)
+* David Wolever on [Postgres MVCC and You] (https://github.com/PythonToronto/archive/blob/master/2017/01/postgres-mvcc-and-you-python-toronto-talk.txt)
 
 ## September 21, 2016
 
