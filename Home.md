@@ -6,8 +6,8 @@ Sponsor/Location: [Unata](https://unata.com/)
 
 Presenters:
 
-* David Wolever on some of his projects [ezabc] (https://github.com/PythonToronto/archive/blob/master/2017/03/wolever) and [autorepr] (https://github.com/wolever/autorepr)
-* David Hariri on [Machine Learning Models at Scale] (https://github.com/PythonToronto/archive/blob/master/2017/03/machine_learning_at_scale.key)
+* David Wolever on some of his projects [ezabc](https://github.com/PythonToronto/archive/blob/master/2017/03/wolever) and [autorepr](https://github.com/wolever/autorepr)
+* David Hariri on [Machine Learning Models at Scale](https://github.com/PythonToronto/archive/blob/master/2017/03/machine_learning_at_scale.key)
 
 ## Feburary 15, 2017
 
@@ -15,7 +15,7 @@ Sponsor/Location: [InteraXon](http://www.choosemuse.com/)
 
 Presenters:
 
-* Martin Durant on [The Memory Footprint of Building Pandas Dataframes] (https://github.com/PythonToronto/archive/blob/master/2017/02/memory_footprint_pandas_dataframes.key)
+* Martin Durant on [The Memory Footprint of Building Pandas Dataframes](https:/github.com/PythonToronto/archive/blob/master/2017/02/memory_footprint_pandas_dataframes.key)
 * Dorlan Pula on Using Logstash
 * Jonathan Bhaskar on Deploying Python with Google Cloud
 * Javier on Visualizing and Classifying EEG Data
@@ -26,9 +26,9 @@ Sponsor/Location: [VM Farms](https://vmfarms.com)
 
 Presenters:
 
-* Hany Fahim on [Tales from the Ops Side - Unpacking an Anomaly] (https://github.com/PythonToronto/archive/blob/master/2017/01/Tales from the Ops Side - Unpacking an Anomaly.pdf)
-* Myles Braithwaite on [Creating Chat Bots] (https://github.com/PythonToronto/archive/blob/master/2017/01/chat-bots.md)
-* David Wolever on [Postgres MVCC and You] (https://github.com/PythonToronto/archive/blob/master/2017/01/postgres-mvcc-and-you-python-toronto-talk.txt)
+* Hany Fahim on [Tales from the Ops Side - Unpacking an Anomaly](https://github.com/PythonToronto/archive/blob/master/2017/01/Tales from the Ops Side - Unpacking an Anomaly.pdf)
+* Myles Braithwaite on [Creating Chat Bots](https://github.com/PythonToronto/archive/blob/master/2017/01/chat-bots.md)
+* David Wolever on [Postgres MVCC and You](https://github.com/PythonToronto/archive/blob/master/2017/01/postgres-mvcc-and-you-python-toronto-talk.txt)
 
 ## September 21, 2016
 
@@ -42,8 +42,8 @@ Presenters:
 (https://github.com/wolever/nose-parameterized), 
 (http://hypothesis.works/articles/calculating-the-mean/) and
 (https://github.com/wolever/pg-histogram/blob/master/histogram.sql)
-* David Langer on [locust.io: load testing that won't make you angry] (https://github.com/PythonToronto/archive/blob/master/2016/09/langer.pdf)
-* Michael Dibernardo on [500 Lines or Less] (https://github.com/PythonToronto/archive/blob/master/2016/09/dibernardo.pdf)
+* David Langer on [locust.io: load testing that won't make you angry](https://github.com/PythonToronto/archive/blob/master/2016/09/langer.pdf)
+* Michael Dibernardo on [500 Lines or Less](https://github.com/PythonToronto/archive/blob/master/2016/09/dibernardo.pdf)
 
 
 ## August 16, 2016
