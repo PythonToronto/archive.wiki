@@ -26,7 +26,7 @@ Sponsor/Location: [VM Farms](https://vmfarms.com)
 
 Presenters:
 
-* Hany Fahim on [Tales from the Ops Side - Unpacking an Anomaly](https://github.com/PythonToronto/archive/blob/master/2017/01/Tales from the Ops Side - Unpacking an Anomaly.pdf)
+* Hany Fahim on [Tales from the Ops Side - Unpacking an Anomaly](https://github.com/PythonToronto/archive/blob/master/2017/01/unpacking_an_anomaly.pdf)
 * Myles Braithwaite on [Creating Chat Bots](https://github.com/PythonToronto/archive/blob/master/2017/01/chat-bots.md)
 * David Wolever on [Postgres MVCC and You](https://github.com/PythonToronto/archive/blob/master/2017/01/postgres-mvcc-and-you-python-toronto-talk.txt)
 
