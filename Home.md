@@ -1,5 +1,25 @@
 # Python Toronto Presentation Archive
 
+## March 15, 2017
+
+Sponsor/Location: [Unata](https://unata.com/)
+
+Presenters:
+
+* David Wolever on some of his projects [ezabc] (https://github.com/PythonToronto/archive/blob/master/2017/03/wolever) and [autorepr] (https://github.com/wolever/autorepr)
+* David Hariri on [Machine Learning Models at Scale] (https://github.com/PythonToronto/archive/blob/master/2017/03/machine_learning_at_scale.key)
+
+## Feburary 15, 2017
+
+Sponsor/Location: [InteraXon](http://www.choosemuse.com/)
+
+Presenters:
+
+* Martin Durant on [The Memory Footprint of Building Pandas Dataframes] (https://github.com/PythonToronto/archive/blob/master/2017/02/memory_footprint_pandas_dataframes.key)
+* Dorlan Pula on Using Logstash
+* Jonathan Bhaskar on Deploying Python with Google Cloud
+* Javier on Visualizing and Classifying EEG Data
+
 ## January 11, 2017
 
 Sponsor/Location: [VM Farms](https://vmfarms.com)
