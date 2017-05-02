@@ -1,5 +1,14 @@
 # Python Toronto Presentation Archive
 
+## April 19, 2017
+
+Sponsor/Location: [Wave](https://waveapps.com)
+
+Presenters:
+
+* Rob van Gennip [Logging In Python](https://github.com/PythonToronto/archive/blob/master/2017/04/LoggingInPython.pptx)
+* Ryan Wilson-Perkin and Stephen Benke gave live demos from Wave
+
 ## March 15, 2017
 
 Sponsor/Location: [Unata](https://unata.com/)
