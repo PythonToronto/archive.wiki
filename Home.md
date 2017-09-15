@@ -1,5 +1,16 @@
 # Python Toronto Presentation Archive
 
+
+## September 13, 2017
+
+Sponsor/Location: [G Adventures](https://www.gadventures.com/)
+
+Presenters:
+
+* Bartek Ciszkowski [Caching the G API](https://github.com/PythonToronto/archive/blob/master/2017/09/GAPI-Sieve.key)
+* Myles Braithwaite [The Art of Web Scraping (archive copy)](https://github.com/PythonToronto/archive/blob/master/2017/09/presentation.ipby) [(deep link)](https://github.com/myles/2017-09-13-python-toronto-web-scraping/blob/master/presentation.ipynb)
+* David Woelver [ECC](https://github.com/PythonToronto/archive/blob/master/2017/09/ECC.pdf)
+
 ## April 19, 2017
 
 Sponsor/Location: [Wave](https://waveapps.com)
